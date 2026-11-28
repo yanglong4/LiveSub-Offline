@@ -1,0 +1,12 @@
+# 核心运行依赖（仅这些就能跑：识别 + 字幕显示）
+sherpa-onnx
+soundcard
+numpy
+
+# 说明：
+#   sherpa-onnx 提供 Silero VAD 与 SenseVoice 识别，无需 torch，无 GPU 依赖
+#   soundcard   通过 WASAPI Loopback 直接抓系统播放的声音，不需要虚拟声卡
+#   tkinter     随 Python 自带，无需安装
+#
+# 本地翻译后端（可选）见 requirements-full.txt
+# 打包 exe 所需依赖见 requirements-build.txt

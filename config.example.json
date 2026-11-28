@@ -1,0 +1,9 @@
+{
+  "backend": "auto",
+  "local_model_dir": "models/nllb-600m-ct2",
+  "api": {
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat"
+  }
+}

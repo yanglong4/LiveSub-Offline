@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# 本地翻译后端（NLLB-200 + CTranslate2，纯 CPU int8）
+#
+# 注意：NLLB-200 模型采用 CC-BY-NC-4.0 许可，禁止商业使用。
+# 商业场景请改用 --translate api，或自行替换为 Opus-MT / M2M100 等宽松许可模型。
+ctranslate2
+sentencepiece

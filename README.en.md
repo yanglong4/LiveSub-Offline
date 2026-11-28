@@ -11,6 +11,12 @@
 
 ---
 
+## Demo
+
+![LiveSub-Offline realtime subtitle demo](docs/demo.gif)
+
+---
+
 ## Why
 
 Watching an unsubtitled Japanese stream, playing a foreign-language game, or sitting in a cross-border meeting? Existing options all fall short:
